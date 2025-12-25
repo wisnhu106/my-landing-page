@@ -1,0 +1,35 @@
+.footer {
+    background: var(--light);
+    color: var(--dark);
+    padding: 20px 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+    gap: 20px;
+    font-size: 0.8rem;
+}
+
+.footer-container {
+    display: flex;
+    /* width: 20%; */
+    max-width: 1200px;
+    /* justify-content: space-between; */
+    gap: 20px;
+}
+
+.footer-container a {
+    text-decoration: none;
+    color: var(--dark);
+}
+
+@media (max-width: 768px) {
+    .footer {
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .footer-container {
+        gap: 10px;
+    }
+}
